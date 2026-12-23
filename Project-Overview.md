@@ -90,7 +90,7 @@ This is an individual project, so all code lives in a single repository:
   - `tests/` – host-side test scripts
   - `build.sh`, `runqemu.sh` – helper scripts
 - **Project board repository:** https://github.com/durecs/aeld-final-project-board
-- **Project board:** https://github.com/users/durecs/projects/<1>
+- **Project board:** https://github.com/users/durecs/projects/1
 
 ## Team Project Members
 Individual project: Daniel Ureña ([@durecs](https://github.com/durecs)). I am responsible for all roles: build system, kernel configuration, application, web UI, and testing.
