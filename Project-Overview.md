@@ -89,11 +89,11 @@ This is an individual project, so all code lives in a single repository:
   - `gpioweb/` – C source for the daemon and the static web page
   - `tests/` – host-side test scripts
   - `build.sh`, `runqemu.sh` – helper scripts
-- **Project board repository:** https://github.com/durecs/aeld-final-project-board
-- **Project board:** https://github.com/users/durecs/projects/1
+- **Project board repository:** https://github.com/durecrs/aeld-final-project-board
+- **Project board:** https://github.com/users/durecrs/projects/1
 
 ## Team Project Members
-Individual project: Daniel Ureña ([@durecs](https://github.com/durecs)). I am responsible for all roles: build system, kernel configuration, application, web UI, and testing.
+Individual project: Daniel Ureña ([@durecrs](https://github.com/durecrs)). I am responsible for all roles: build system, kernel configuration, application, web UI, and testing.
 
 ## Schedule Page
 See the [Schedule](Schedule) page.
