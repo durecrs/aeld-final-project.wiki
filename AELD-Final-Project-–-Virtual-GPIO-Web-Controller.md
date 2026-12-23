@@ -1,6 +1,6 @@
 
 
-Project Overview: https://github.com/<TU_USUARIO>/aeld-final-project/wiki/Project-Overview
+Project Overview: https://github.com/durecrs/aeld-final-project/wiki/Project-Overview
 
-Schedule: https://github.com/<TU_USUARIO>/aeld-final-project/wiki/Schedule
+Schedule: https://github.com/durecrs/aeld-final-project/wiki/Schedule
 
