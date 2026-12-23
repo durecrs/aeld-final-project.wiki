@@ -5,9 +5,9 @@ Project board: https://github.com/users/durecs/projects/1
 ## Sprint 1 – Build system and virtual GPIO
 | Issue | Assignee | Blocked by | Status |
 |---|---|---|---|
-| [#1 Create Buildroot external tree that boots on QEMU aarch64 with SSH and port forwarding](https://github.com/<TU_USUARIO>/aeld-final-project/issues/1) | @<TU_USUARIO> | – | In Progress |
-| [#2 Enable gpio-sim and libgpiod, and create the virtual GPIO chip at boot](https://github.com/<TU_USUARIO>/aeld-final-project/issues/2) | @<TU_USUARIO> | #1 | Not Started |
-| [#3 Build a gpioweb prototype as a Buildroot package (libgpiod set/get)](https://github.com/<TU_USUARIO>/aeld-final-project/issues/3) | @<TU_USUARIO> | #1, #2 | Not Started |
+| [#1 Create Buildroot external tree that boots on QEMU aarch64 with SSH and port forwarding](https://github.com/durecs/aeld-final-project/issues/1) | @durecs | – | In Progress |
+| [#2 Enable gpio-sim and libgpiod, and create the virtual GPIO chip at boot](https://github.com/durecs/aeld-final-project/issues/2) | @durecs | #1 | Not Started |
+| [#3 Build a gpioweb prototype as a Buildroot package (libgpiod set/get)](https://github.com/durecs/aeld-final-project/issues/3) | @durecs | #1, #2 | Not Started |
 
 ## Sprint 2 – Daemon and HTTP API (planned)
 | Item | Assignee | Status |
