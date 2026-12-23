@@ -89,7 +89,7 @@ This is an individual project, so all code lives in a single repository:
   - `gpioweb/` – C source for the daemon and the static web page
   - `tests/` – host-side test scripts
   - `build.sh`, `runqemu.sh` – helper scripts
-- **Project board repository:** https://github.com/durecrs/aeld-final-project-board
+<- **Project board repository:** https://github.com/durecrs/aeld-final-project-board>
 - **Project board:** https://github.com/users/durecrs/projects/1
 
 ## Team Project Members
