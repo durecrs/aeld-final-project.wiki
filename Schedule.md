@@ -1,5 +1,5 @@
 
-Project board: https://github.com/users/durecs/projects/1
+Project board: https://github.com/users/durecrs/projects/1
 
 ## Sprint 1 – Build system and virtual GPIO
 | Issue | Assignee | Blocked by | Status |
