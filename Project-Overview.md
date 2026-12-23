@@ -83,7 +83,7 @@ This project is not shared with any other course. All of the work is implemented
 
 ## Source Code Organization
 This is an individual project, so all code lives in a single repository:
-- **Buildroot implementation and all source code:** https://github.com/durecs/aeld-final-project
+- **Buildroot implementation and all source code:** https://github.com/durecrs/aeld-final-project
   - `buildroot/` – Buildroot as a git submodule
   - `base_external/` – external tree: defconfig, kernel config fragment, packages, rootfs overlay (init scripts)
   - `gpioweb/` – C source for the daemon and the static web page
