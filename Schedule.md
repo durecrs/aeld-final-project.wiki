@@ -1,4 +1,3 @@
-# Schedule
 
 Project board: https://github.com/users/durecs/projects/1
 
